@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal</title>
+    <link rel="stylesheet" href="../CSS/Terminal.css">
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS/loader.css">
+    <link rel="stylesheet" href="../fontawesome-free-6.4.0-web/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="wrapper">
+            <svg>
+                <text x="50%" y="50%" dy=".35em" text-anchor="middle" style="margin-top: 40rem;">
+                    E - TRANSIT LTD
+                </text>
+            </svg>
+        </div>
+    </div>
+
+
+    <div id="main">
+        <header id="myPage">
+            <!-- Top Nav  -->
+            <div class="top-nav" id="home">
+                <div class="container">
+                    <div class="row justify-content-between">
+                        <div class="col-auto">
+                            <p><i class="fa-solid fa-envelope" style="color: #ffffff;"></i> E-Transit@gmail.com</p>
+                            <p><i class="fa-solid fa-phone-volume" style="color: #ffffff;"></i> (081) 0016-7556</p>
+                        </div>
+                        <div class="col-auto social-icons" style="gap:10px;">
+                            <a href=""><i class="fa-brands fa-facebook fa-beat-fade fa-lg"
+                                    style="color: #ffffff;"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram  fa-beat-fade fa-lg"
+                                    style="color: #ffffff;"></i></a>
+                            <a href=""><i class="fa-brands fa-twitter fa-beat-fade fa-lg"
+                                    style="color: #ffffff;"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- header background -->
+            <div class="nav-bg">
+
+
+                <!-- Bottom Nav  -->
+                <nav class="navbar animate__fadeIn navbar-expand-lg  bg-light navbar-light fixed-top" id="nav">
+                    <div class="container">
+                        <a class="navbar-brand " href="#">
+                            <h2 style="font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">E-Transit
+                            </h2>
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-current="page" href="index.html">HOME</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="AboutUs.html">ABOUT US</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="Terminal.html">TERMINAL</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#services">ROUTES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#portfolio">BOOKING</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#reviews">SERVICES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#blog">CONTACT</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="FAQ.html">FAQ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <div class="headercontent">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col text-center" style="position: relative; top: 15rem;">
+                                <h2 style="font-size: 50px;
+                                     font-weight: 800;
+                                      position: relative;
+                                       top: 15px; color: #ffffff;">
+                                    E - Transit Parks Location <br>
+                                </h2>
+
+                                <h4 style="color: rgb(156, 110, 50); margin-top: 4rem;">
+                                    E - Transit Terminals and Address
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </header>
+
+        <!-- section1 -->
+        <section>
+            <div class="container-fluid">
+                <div class="row">   
+                    
+                    <div class="col-12 py-4 " style="display: flex; justify-content: center; align-content: center;">
+                        <div class="search-bar shadow">
+                            <p style="padding: 0 16px; position: relative; top: 7px; color: rgb(156, 110, 50);" >All States<div class="vr"></div></p>
+                            <input type="text" placeholder="Search Our locations / terminals" id="searchInput">
+                            <button type="submit"><i class="fa fa-search"></i>SEARCH</button>
+                        </div>
+                    </div>
+
+                    <div class="col-12 py-6" style="margin: auto; width: 90%; padding: 30px;">
+                        <table class="table" id="table1">
+                            <thead>
+                              <tr>
+                                <th scope="col"><h1>Name</h1></th>
+                                <th scope="col"><h1>Address</h1></th>
+                                <th scope="col"><h1>State</h1></th>
+                                <th scope="col"></th>
+                              </tr>
+                            </thead>
+                            <tbody style="color: rgb(156, 110, 50);">
+                              <tr>
+                                <td>Aba, Asa Road Highway</td>
+                                <td>No. 14 Asa Road, Aba, Abia State</td>
+                                <td>Abia State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="TerminalView.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Aba, Asa Road Local</td>
+                                <td>No. 13 Asa Road, Aba, Abia State</td>
+                                <td>Abia State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView1.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Aba, Factory Road</td>
+                                <td>No 1, Factory Road, Opp. Aba Town Hall, Aba, Abia State</td>
+                                <td>Abia State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView2.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abakaliki, 25A Afikpo Rd. Highway</td>
+                                <td>No 25A, Afikpo Road, For Highway. Abakaliki, Ebonyi State</td>
+                                <td>Ebonyi State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView3.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abuja, Gwagwalada</td>
+                                <td>Along Abuja/Lokoja Expressway, Opp. Brifina Hotel, Tagiri</td>
+                                <td>FCT</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView4.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abuja, Kubwa</td>
+                                <td>Kukwaba Market and Transit Park, Kubwa, Abuja</td>
+                                <td>FCT</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView5.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abuja, Mararaba</td>
+                                <td>By Last Bus Stop, Keffi Road, Mararaba, Nassarawa,</td>
+                                <td>FCT</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView6.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abuja, Utako</td>
+                                <td>No 39 Ajose Adeogun Street Opp. Ifesinachi Park, Jabi- Utako</td>
+                                <td>FCT</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView7.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Abuja, Zuba</td>
+                                <td>Near Fruit Market, Zuba, Abuja</td>
+                                <td>FCT</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView8.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Afikpo, Ngodo Road</td>
+                                <td>No 7 Ngodo Road, Amangballa, Afikpo-North Ebonyi State</td>
+                                <td>Ebonyi State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView9.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Asaba</td>
+                                <td>88, Ibuzo Road, Koka Junction Opposite Oshimili Magistrate Court, Asaba Delta State.</td>
+                                <td>Delta State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView10.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Awka, Uni-Zik Junction Opposite</td>
+                                <td>No, 112 Arthur Eze Avenue, Uni-zik Junction Opp. Sinai-Oil, Awka, Anambra State.</td>
+                                <td>Anambra State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView11.html">View terminal</a></button></td>
+                              </tr>
+
+                              <tr>
+                                <td>Benin,119 Akpakpava Road, 2nd Junction</td>
+                                <td>No 119 Akpakpava Road, 2nd Junction, Benin City</td>
+                                <td>Edo state</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView12.html">View terminal</a></button></td>                   
+                              </tr>
+
+                              <tr>
+                                <td>Calabar, Bedwell Street</td>
+                                <td>No 56 Bedwell Street, Behind Watt Market, Calabar, Cross River</td>
+                                <td>Cross River State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView13.html">View terminal</a></button></td>                   
+                              </tr>
+
+                              <tr>
+                                <td>Calabar, Ettagbo</td>
+                                <td>Plot 277 Etagbor Road, Beside UNICAL Small Gate, Calabar, Cross River</td>
+                                <td>Cross River State</td>  
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="../TerminalPages/TerminalView14.html">View terminal</a></button></td>                 
+                              </tr>
+
+                              <tr>
+                                <td>Enugu, Abakpa</td>
+                                <td>Liberty Junction, By Oqwuago Road, Abakpa Nike, Enugu State</td>
+                                <td>Enugu State</td> 
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="">View terminal</a></button></td>                  
+                              </tr>
+
+                              <tr>
+                                <td>Enugu, Emene</td>
+                                <td>No. 8-12 Peace Factory Road, Emene Industrial Layout, Enugu</td>
+                                <td>Rivers State</td>
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="">View terminal</a></button></td>                   
+                              </tr>
+
+                              <tr>
+                                <td>Enugu, Garriki</td>
+                                <td>Opposite Garriki Market, Enugu</td>
+                                <td>Enugu State</td>  
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="">View terminal</a></button></td>                 
+                              </tr>
+
+                              <tr>
+                                <td>Enugu, Ogbete</td>
+                                <td>By Enugu Ogbete Old Park Nigeria Prisons, Enugu State</td>
+                                <td>Enugu State</td> 
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="">View terminal</a></button></td>                  
+                              </tr>
+
+                              <tr>
+                                <td>Enugu, Okpara Avenue</td>
+                                <td>No 6 Okpara Avenue, By Holy Ghost Roundabout, Enugu</td>
+                                <td>Enugu State</td>  
+                                <td><button type="button" class="btn btn-outline-primary btn-sm shadow"><a href="">View terminal</a></button></td>                 
+                              </tr>
+                            </tbody>
+                          </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+<script src="../bootstrap/js/bootstrap.min.js"></script>
+<script src="../js/bootstrap.bundle.min.js"></script>
+<script>
+    loader = document.getElementById('loader')
+    main = document.getElementById('main')
+    main.style.display = 'None'
+
+    setTimeout(() => {
+        loader.style.display = 'None'
+        main.style.display = 'block'
+    }, 3000);
+
+    function showPage() {
+        window.location.href = 'loader.html';
+        document.getElementById("myPage").style.display = "block";
+    }
+
+    const navbar = document.querySelector('.navbar');
+
+    -
+        window.addEventListener('scroll', () => {
+
+            if (window.scrollY > 200) {
+
+
+                navbar.style.width = '100%';
+                navbar.style.marginTop = '0';
+            } else {
+
+                navbar.style.width = '';
+                navbar.style.marginTop = '60px';
+            }
+        });
+
+
+    const searchInput = document.getElementById("searchInput");
+    const table = document.getElementById("table1");
+    const rows = table.getElementsByTagName("tr");
+
+    searchInput.addEventListener("input", function () {
+        const searchTerm = searchInput.value.toLowerCase();
+
+        for (let i = 1; i < rows.length; i++) {
+            const rowData = rows[i].getElementsByTagName("td");
+            let found = false;
+
+            for (let j = 0; j < rowData.length; j++) {
+                const cellData = rowData[j].innerText.toLowerCase();
+
+                if (cellData.includes(searchTerm)) {
+                    rowData[j].classList.add("highlight");
+                    found = true;
+                } else {
+                    rowData[j].classList.remove("highlight");
+                }
+            }
+
+            rows[i].style.display = found ? "" : "none";
+        }
+    });
+</script>
+
+</html>

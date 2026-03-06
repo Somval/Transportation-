@@ -1,0 +1,81 @@
+/* top nav bar */
+.top-nav {
+    background-color: rgb(36, 36, 36);
+    color: #fff;
+    padding: 9px 0;
+}
+
+.top-nav p {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+.top-nav span,
+.top-nav i {
+    vertical-align: middle;
+}
+
+/* top nav icons */
+.social-icons a {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    color: #fff;
+    /* background-color: rgba(255, 255, 255, 0.25); */
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+    row-gap: 15;
+}
+
+.nav-link{
+    display: inline-block;
+    position: relative;
+    color: black;
+    font-family: sans-serif;
+    /* font-size: 20px; */
+    cursor: pointer;
+    /* transition: 0.4s all ease; */
+}
+.nav-link:hover{
+    color: #cdcdcd;
+    transition: 0.4s all ease;
+}
+.nav-link::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #0051ff;
+    transform-origin: bottom right;
+    transition: transform 0.5s ease-out;
+}
+.nav-link:hover::after{
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.navbar{
+    background-color: white !important;
+    margin: auto;
+    box-shadow:  0px 6px 30px rgba(0, 0, 0, 0.20);
+    margin: auto;
+    margin-top: 80px;
+    width: 90%;
+    transition: 0.6s;
+}
+
+.nav-bg{
+    /* background:linear-gradient(rgba(23, 22, 22, 0.5), rgba(23, 23, 22, 0.5)),url(../Images/pexels-timcompound-3608967.jpg); */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../Images/project4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    height: 70vh;
+}
